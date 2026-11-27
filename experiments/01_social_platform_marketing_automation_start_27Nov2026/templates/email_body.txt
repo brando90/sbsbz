@@ -1,0 +1,16 @@
+Dance with us this {term}!
+
+Bachata Sensual — {bachata_when}
+{bachata_venue}
+{bachata_slots}
+{instructor_line}
+
+{zouk_section}
+
+{free_line}
+
+Weekly updates and party RSVP: {linktree}
+Instagram: {instagram_url}
+
+With rhythm and joy,
+SBSBZ Club Leadership

@@ -1,0 +1,33 @@
+{
+  "campaign_id": "example-not-a-live-event",
+  "facts_are_current": false,
+  "is_event_day": false,
+  "term": "[term/quarter]",
+  "linktree": "https://linktr.ee/stanfordbachatazouk",
+  "instagram_url": "https://www.instagram.com/stanford_bachata_sensual_zouk/",
+  "free_for_stanford": true,
+  "flyer_path": null,
+  "instructor": null,
+  "bachata": {
+    "confirmed": true,
+    "day": "[day]",
+    "date": "[date]",
+    "venue": "Escondido Village Graduate Residences (EVGR) C Dance Studio",
+    "slots": [
+      {"label": "beginner", "time": "[time]"},
+      {"label": "intermediate", "time": "[time]"},
+      {"label": "social/practice", "time": "[time]"}
+    ]
+  },
+  "zouk": {
+    "confirmed": false
+  },
+  "post_to": [
+    "whatsapp",
+    "instagram_post",
+    "instagram_story",
+    "facebook_group",
+    "discord",
+    "email"
+  ]
+}

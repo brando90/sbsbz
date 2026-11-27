@@ -1,0 +1,15 @@
+💃 Dance with us this {term}!
+
+📆 *Bachata Sensual* class happens *{bachata_when}*!
+
+📍{bachata_venue}
+
+{bachata_slots}
+
+{instructor_line}
+
+{zouk_section}
+
+{free_line}
+
+Join/get weekly updates & party RSVP: {linktree}

@@ -13,6 +13,10 @@
 - Before editing, inspect the current branch and working-tree changes. Older event branches can contain outdated README instructions referring to `sbsbz-web`; preserve their work and consult current `origin/main` guidance. Do not reset or merge an event branch merely to change repositories.
 - See `~/sbsbz/docs/repository-consolidation.md` for the file audit and retained design/history references. Use the current README for development and build commands.
 
+## Experiments land on main (Brando, 11-27-2026)
+
+Verified work lands on `main` by default. Put it in a numbered folder `experiments/NN_<name>_start_<DDMonYYYY>/` with `results.md` in that folder. Do not park verified work on a branch. This matches `brando90/agents-config` Rules 81, 39, 88, and 93. If the checkout cannot push to `main`, open a pull request that targets `main` and say so in `results.md`.
+
 ## Club advertising context
 
 Before club advertising work, read docs/advertising-playbook.md and the current campaign records under events/. The playbook links the shared Google document and explains preparation versus sending, confirmed facts, instructor fallback, asset reuse, appropriate outreach and duplicate prevention.
