@@ -2,22 +2,110 @@
   "from_address": "brando9@stanford.edu",
   "reply_to": "sbachatasensualzouk@gmail.com",
   "weekly_lists": [
-    "stanford_bachata_zouk@lists.stanford.edu",
-    "rains-chat@lists.stanford.edu",
-    "evgr-a-announce@llists.stanford.edu",
-    "evgr-c-announce@llists.stanford.edu",
-    "lyman-unofficial@lists.stanford.edu"
+    "stanford_bachata_zouk@lists.stanford.edu"
   ],
   "always_bcc": [
-    "Tophnotch@gmail.com",
-    "riepingc@stanford.edu",
+    "brandojazz@gmail.com",
     "brando9@stanford.edu",
-    "brandojazz@gmail.com"
+    "Tophnotch@gmail.com",
+    "riepingc@stanford.edu"
   ],
   "quarterly_lists": [
     "dance-news@lists.stanford.edu",
     "comunidad@lists.stanford.edu",
     "centrograds@lists.stanford.edu"
+  ],
+  "expanded_destinations": [
+    {
+      "address": "stanford_bachata_zouk@lists.stanford.edu",
+      "delivery": "weekly_automatic",
+      "reason": "Club list for the weekly class note."
+    },
+    {
+      "address": "rains-chat@lists.stanford.edu",
+      "delivery": "held",
+      "reason": "Residence list. A past Stanford-sender delivery does not authorize a weekly automatic send. Confirm that the list welcomes this frequency before a human sends."
+    },
+    {
+      "address": "evgr-a-announce@lists.stanford.edu",
+      "delivery": "held",
+      "reason": "Escondido Village Graduate Residences A told organizers that only neighborhood community associates may post to the announce list. Do not automatic-send."
+    },
+    {
+      "address": "evgr-a-announce@llists.stanford.edu",
+      "delivery": "blocked",
+      "reason": "Typo of the lists.stanford.edu domain from an old draft. Not a destination."
+    },
+    {
+      "address": "evgr-b-announce@lists.stanford.edu",
+      "delivery": "blocked",
+      "reason": "Reserved for community-associate events. Never a club advertising destination."
+    },
+    {
+      "address": "evgr-b-announce@llists.stanford.edu",
+      "delivery": "blocked",
+      "reason": "Typo domain and a blocked announce list. Never a club advertising destination."
+    },
+    {
+      "address": "evgr-b-chat@lists.stanford.edu",
+      "delivery": "resident_forward_only",
+      "reason": "Residents-only. A willing resident has to forward. Direct organizer posts are refused. Not an automatic recipient."
+    },
+    {
+      "address": "evgr-c-announce@lists.stanford.edu",
+      "delivery": "held",
+      "reason": "Permission for the Escondido Village Graduate Residences C announce list is not confirmed. The B restriction does not grant permission for C. Do not automatic-send."
+    },
+    {
+      "address": "evgr-c-announce@llists.stanford.edu",
+      "delivery": "blocked",
+      "reason": "Typo of the lists.stanford.edu domain from an old draft. Not a destination."
+    },
+    {
+      "address": "lyman-unofficial@lists.stanford.edu",
+      "delivery": "held",
+      "reason": "A send from a personal Gmail account was rejected, and delivery from the Stanford sender is unverified. Do not automatic-retry."
+    },
+    {
+      "address": "dance-news@lists.stanford.edu",
+      "delivery": "quarterly_manual",
+      "reason": "One post per group and no attachments. Not a weekly list. Confirm this quarter was not already submitted before sending."
+    },
+    {
+      "address": "comunidad@lists.stanford.edu",
+      "delivery": "quarterly_manual",
+      "reason": "Direct posting from a nonmember has failed. Prefer a relay through comunidad-owner@lists.stanford.edu. Not a weekly automatic destination."
+    },
+    {
+      "address": "centrograds@lists.stanford.edu",
+      "delivery": "quarterly_manual",
+      "reason": "Graduate-only. Not a weekly automatic destination."
+    },
+    {
+      "address": "brandojazz@gmail.com",
+      "delivery": "always_bcc",
+      "reason": "Required blind copy for club messages."
+    },
+    {
+      "address": "brando9@stanford.edu",
+      "delivery": "always_bcc",
+      "reason": "Required blind copy for club messages. Deduplicate if this address is already on To."
+    },
+    {
+      "address": "Tophnotch@gmail.com",
+      "delivery": "preserved_bcc",
+      "reason": "Already present in the committed recipient list. Kept and deduplicated."
+    },
+    {
+      "address": "riepingc@stanford.edu",
+      "delivery": "preserved_bcc",
+      "reason": "Already present in the committed recipient list. Kept and deduplicated."
+    },
+    {
+      "address": "brando.science@gmail.com",
+      "delivery": "blocked",
+      "reason": "Club messages do not copy this work inbox."
+    }
   ],
   "resident_forwarding_only": [
     {

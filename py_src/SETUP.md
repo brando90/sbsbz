@@ -68,6 +68,9 @@ chmod 600 ~/.config/sbsbz/smtp_config.json
 # Dry run (no credentials needed)
 python py_src/send_weekly_email.py --dry-run --subject "Test 💃🕺" --body "Hello from SBSBZ!"
 
+# UTF-8 / emoji round-trip and mock SMTP (no credentials, no network)
+python experiments/02_email_utf8_emoji_sender_start_27Nov2026/test_utf8_email.py
+
 # Send test email to yourself only
 python py_src/send_weekly_email.py --test-addr brandojazz@gmail.com --subject "Test 💃🕺" --body "Hello from SBSBZ!"
 
