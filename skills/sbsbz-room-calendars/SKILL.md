@@ -37,7 +37,11 @@ Rules and calendar pages: [Common Space Reservations](https://rde.stanford.edu/s
 
 1. Open <https://outlook.office.com/calendar> in the browser, signed in to Stanford (`brando9@stanford.edu`) through Stanford SSO.
 2. **Add calendar > From directory**, search **"EVGR C 153"**, and add it. It stays added for next time.
-3. Go to the date. The room shows **busy blocks only** ("Busy"), with no titles or organizers. Example, Fri 12/11/2026: free 3–9 PM, busy 9 PM–midnight, free midnight–1 AM. That 9 PM booking is why SBSBZ got only 6–9 PM that Friday.
+3. Go to the date. The room shows **busy blocks only** ("Busy"), with no titles or organizers.
+
+**This room calendar displays in Eastern time: subtract 3 hours for Pacific (e.g., SBSBZ's Fri 12/11 6–9 PM Pacific booking shows as 9 PM–midnight; a Thu 12/10 block shown as 7:30–10:30 PM is 4:30–7:30 PM Pacific). Always check the time zone setting before reporting times.**
+
+Example, Fri 12/11/2026 (as displayed, Eastern): free 3–9 PM, busy 9 PM–midnight, free midnight–1 AM. In Pacific that is free noon–6 PM, busy 6–9 PM, free 9–10 PM. The busy block is SBSBZ's own 6–9 PM booking; the 6–9 PM limit came from EVGR's 3-hour rule, not from another booking.
 
 ## Rules and gotchas
 
