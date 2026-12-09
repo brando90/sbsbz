@@ -34,3 +34,5 @@ For Stanford Bachata Sensual & Brazilian Zouk messages, do not copy the work inb
 To print club flyers on Stanford Cardinal Print, follow `skills/sbsbz-cardinal-print-flyers/SKILL.md` and use its `scripts/print_flyers.sh`. When Brando asks to print, print: he has approved the cost. The skill also holds a copy-paste prompt for Claude, Codex or ChatGPT agents.
 
 For Financial Officer (FO) work (instructor, DJ or food invoices and quotes, GSC/ASSU funding requests, GrantEd payments, reimbursements, the club ledger), follow `skills/sbsbz-financial-officer/SKILL.md`. Agents prepare GrantEd-ready packets in a gitignored `events/MM-DD-YYYY-fo-<task>/private/` folder. With Brando's stored Stanford login, agents may also sign in to GrantEd and submit the requests he asked for (10-14-2026); they never take trainings as him or pay anyone.
+
+To check or book a Stanford grad-housing room for an SBSBZ event (Havana/GCC, Hacienda, Kennedy Great Room, EVGR C 153 Dance Studio), find each room calendar and its booking form and contact in `skills/sbsbz-room-calendars/SKILL.md`.
